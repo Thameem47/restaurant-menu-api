@@ -86,7 +86,7 @@ restaurant-menu-api/
 
 1. **Clone the repository**
 ```bash
-git clone <REPO_URL>
+git clone https://github.com/Thameem47/restaurant-menu-api.git
 cd restaurant-menu-api
 ```
 
@@ -104,7 +104,6 @@ npm start
 - API endpoints: `http://localhost:3000/menu`, `http://localhost:3000/menu/vegetarian`, `http://localhost:3000/menu/categories`
 - Frontend: Open `http://localhost:3000/` in your browser
 
-> **Note:** Replace `<REPO_URL>` with your GitHub repository URL once you push the code.
 
 ## Features
 - Returns full menu via API
@@ -114,7 +113,7 @@ npm start
 - In-memory data (no database required)
 
 ## GitHub Repository Link
-Add your repository URL here after pushing the project to GitHub.
+`https://github.com/Thameem47/restaurant-menu-api.git`
 
 ## Author Information
-Your Name
+Thameem
